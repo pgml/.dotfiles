@@ -1,5 +1,5 @@
 :root {
-	--font:  VictorMono Nerd Font, MesloLGSDZ Nerd Font;
+	--font: SF UI Display, VictorMono Nerd Font, MesloLGSDZ Nerd Font;
 	--font-size: 13px;
 
 	--radius: 5px;
@@ -18,9 +18,9 @@
 	--font-weight: 400;
 	--fg: #bbb;
 	--fg-muted: #999;
-	--bg: rgba(46, 56, 66, 0.1);
-	--border: rgba(126, 136, 146, 0.4);
-	--shadow: rgba(0, 0, 0, 0.0) 2px 2px 5px 2px;
+	--bg: rgba(46, 56, 66, 0.2);
+	--border: rgba(226, 236, 246, 0.0);
+	--shadow: inset rgba(255, 255, 255, 0.0) 0px -1px 0px 0px;
 	--accent: rgb(94, 129, 172);
 	--danger: #ff757f;
 

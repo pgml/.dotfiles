@@ -54,6 +54,46 @@ output "HDMI-A-1" {
 	position x=0 y=1080
 }
 
+workspace "work" {
+	open-on-output "DP-3"
+}
+
+workspace "audio" {
+	open-on-output "DP-3"
+}
+
+workspace "gaming" {
+	open-on-output "DP-3"
+}
+
+workspace "comms" {
+	open-on-output "HDMI-A-1"
+}
+
+
+window-rule {
+	match app-id=r#"^com\.mitchellh\.ghostty\.work$"#
+	open-on-workspace "work"
+}
+
+window-rule {
+	match app-id=r#"^REAPER$"#
+	match app-id=r#"^(deezer-desktop|Deezer)$"#
+	open-on-workspace "audio"
+}
+
+window-rule {
+	match app-id=r#"^steam$"#
+	match app-id=r#"^net\.lutris\.Lutris$"#
+	open-on-workspace "gaming"
+}
+
+window-rule {
+	match app-id=r#"^(discord|com\.discordapp\.Discord)$"#
+	match app-id=r#"^(thunderbird|thunderbird-default|org\.mozilla\.Thunderbird)$"#
+	open-on-workspace "comms"
+}
+
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Layout
 layout {
 	gaps 12
