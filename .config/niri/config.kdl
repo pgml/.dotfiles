@@ -272,7 +272,11 @@ binds {
 	Mod+Ctrl+V hotkey-overlay-title="Toggle WireGuard" { spawn "~/.config/ironbar/scripts/wireguard" "toggle"; }
 
 	Mod+T {
-		spawn "ghostty" "+new-window";
+		spawn-sh "ghostty +new-window";
+	}
+
+	Mod+Shift+T {
+		spawn "rex-rune";
 	}
 
 	Mod+Ctrl+T {

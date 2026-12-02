@@ -1,0 +1,33 @@
+name = "Breadog"
+appearance = "light"
+
+ground = "#dbdbdc"
+sidebar = "#d1d1d2"
+card = "#e6e6e7"
+popover = "#e6e6e7"
+surface_raised = "#e6e6e7"
+ink = "#362c24"
+muted = "#6e6258"
+accent = "#005cb4"
+accent2 = "#8b4c00"
+live = "#007232"
+warning = "#ae6000"
+danger = "#b10b00"
+on_accent = "#ffffff"
+terminal_selection = "#362c24"
+border_subtle = "#c8c8c9"
+border_strong = "#aeaeb0"
+
+[terminal]
+background = "#dbdbdc"
+foreground = "#362c24"
+cursor = "#362c24"
+cursor_text = "#f1ebe6"
+selection_background = "#362c24"
+selection_foreground = "#f1ebe6"
+ansi = [
+  "#362c24", "#b10b00", "#007232", "#8b4c00",
+  "#005cb4", "#9b0097", "#006a78", "#baa99d",
+  "#514337", "#de1100", "#008f40", "#ae6000",
+  "#0074e1", "#c300bd", "#008697", "#eae1da"
+]

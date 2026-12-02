@@ -1,0 +1,346 @@
+{
+  "sidebar_width": 230.0,
+  "sidebar_open": true,
+  "window_size": [
+    1846.0,
+    1027.0
+  ],
+  "interface": {
+    "toolbar": "hidden",
+    "tabs_fill_available_space": false,
+    "tab_numbers": true,
+    "tab_icon_count": 5,
+    "tab_icon_color": "active_tab",
+    "pane_padding_vertical": 8.0,
+    "highlight_active_pane": true,
+    "fade_inactive_pane_headers": true,
+    "fade_pane_headers_in_inactive_window": true
+  },
+  "vertical_tabs": true,
+  "pane_density": "compact",
+  "pane_header": "on_hover",
+  "pane_padding": 8.0,
+  "font_size": 15.0,
+  "terminal": {
+    "font": {
+      "style": "regular",
+      "line_height": 0,
+      "spacing": 0,
+      "spacing_unit": "px",
+      "bold_italic": "both"
+    },
+    "cursor_style": "block",
+    "cursor_force": false,
+    "key_sequence_hints": true,
+    "local_echo": "adaptive",
+    "copy_on_selection": false,
+    "primary_selection": true,
+    "selection_foreground": "theme",
+    "selection_background": "theme",
+    "selection_rounded": true,
+    "keep_program_background": true
+  },
+  "font_family": "VictorMono Nerd Font Mono",
+  "font_fallbacks": [],
+  "ui_scale": 1.0,
+  "notice_position": "top_right",
+  "notifications": {
+    "show_in_tabs": true,
+    "system_notifications": true,
+    "working": false,
+    "blocked": true,
+    "error": true,
+    "done": true,
+    "program_messages": true
+  },
+  "updates": {
+    "check": true,
+    "install_automatically": false
+  },
+  "downloads": {},
+  "agent_session_naming": false,
+  "chrome_theme": "custom:mariana",
+  "dark_chrome_theme": "midnight-tundra",
+  "light_chrome_theme": "ghostty:3024 Day",
+  "appearance_slots_seeded": true,
+  "terminal_theme": "follow_chrome",
+  "terminal_theme_chosen": true,
+  "terminal_theme_declared": true,
+  "generated_titles": true,
+  "recorded_shortcuts": [
+    {
+      "keys": [
+        "ctrl+pagedown"
+      ],
+      "action": "client.tab.next",
+      "remove": true
+    },
+    {
+      "keys": [
+        "ctrl+pageup"
+      ],
+      "action": "client.tab.previous",
+      "remove": true
+    },
+    {
+      "keys": [
+        "ctrl+shift+d"
+      ],
+      "action": "pane.split",
+      "args": {
+        "direction": "right"
+      },
+      "remove": true
+    },
+    {
+      "keys": [
+        "ctrl+alt+d"
+      ],
+      "action": "pane.split",
+      "args": {
+        "direction": "down"
+      },
+      "remove": true
+    },
+    {
+      "keys": [
+        "ctrl+alt+left"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "left"
+      },
+      "remove": true
+    },
+    {
+      "keys": [
+        "alt+h"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "left"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+alt+right"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "right"
+      },
+      "remove": true
+    },
+    {
+      "keys": [
+        "alt+l"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "right"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+alt+up"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "up"
+      },
+      "remove": true
+    },
+    {
+      "keys": [
+        "alt+k"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "up"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+alt+down"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "down"
+      },
+      "remove": true
+    },
+    {
+      "keys": [
+        "alt+j"
+      ],
+      "action": "pane.focus",
+      "args": {
+        "direction": "down"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "f"
+      ],
+      "action": "pane.new_floating"
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "h"
+      ],
+      "action": "pane.resize",
+      "args": {
+        "direction": "left"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "l"
+      ],
+      "action": "pane.resize",
+      "args": {
+        "direction": "right"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "v"
+      ],
+      "action": "pane.split",
+      "args": {
+        "direction": "right"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "s"
+      ],
+      "action": "pane.split",
+      "args": {
+        "direction": "down"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+shift+b"
+      ],
+      "action": "client.sidebar.toggle",
+      "remove": true
+    },
+    {
+      "keys": [
+        "ctrl+shift+s"
+      ],
+      "action": "client.sidebar.toggle"
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "x"
+      ],
+      "action": "pane.close"
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "m"
+      ],
+      "action": "pane.minimize_layer"
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "r"
+      ],
+      "action": "pane.restore_layer"
+    },
+    {
+      "keys": [
+        "ctrl+shift+t"
+      ],
+      "action": "client.tab.new",
+      "remove": true
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "n"
+      ],
+      "action": "client.tab.new"
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "k"
+      ],
+      "action": "pane.resize",
+      "args": {
+        "direction": "up"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+a",
+        "j"
+      ],
+      "action": "pane.resize",
+      "args": {
+        "direction": "down"
+      }
+    },
+    {
+      "keys": [
+        "ctrl+alt+shift+t"
+      ],
+      "action": "client.toolbar.toggle",
+      "remove": true
+    },
+    {
+      "keys": [
+        "ctrl+shift+t"
+      ],
+      "action": "client.toolbar.toggle"
+    },
+    {
+      "keys": [
+        "alt+shift+j"
+      ],
+      "action": "client.tab.next"
+    },
+    {
+      "keys": [
+        "alt+shift+k"
+      ],
+      "action": "client.tab.previous"
+    },
+    {
+      "keys": [
+        "ctrl+alt+shift+j"
+      ],
+      "action": "session.next"
+    },
+    {
+      "keys": [
+        "ctrl+alt+shift+k"
+      ],
+      "action": "session.previous"
+    },
+    {
+      "keys": [
+        "alt+shift+r"
+      ],
+      "action": "client.tab.rename"
+    },
+    {
+      "keys": [
+        "ctrl+alt+shift+r"
+      ],
+      "action": "session.rename"
+    }
+  ]
+}
