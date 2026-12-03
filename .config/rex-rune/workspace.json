@@ -1,346 +1,428 @@
 {
-  "sidebar_width": 230.0,
-  "sidebar_open": true,
-  "window_size": [
-    1846.0,
-    1027.0
-  ],
-  "interface": {
-    "toolbar": "hidden",
-    "tabs_fill_available_space": false,
-    "tab_numbers": true,
-    "tab_icon_count": 5,
-    "tab_icon_color": "active_tab",
-    "pane_padding_vertical": 8.0,
-    "highlight_active_pane": true,
-    "fade_inactive_pane_headers": true,
-    "fade_pane_headers_in_inactive_window": true
-  },
-  "vertical_tabs": true,
-  "pane_density": "compact",
-  "pane_header": "on_hover",
-  "pane_padding": 8.0,
+  "agent_session_naming": false,
+  "appearance_slots_seeded": true,
+  "chrome_theme": "custom:mariana-rounded",
+  "dark_chrome_theme": "custom:mariana-rounded",
+  "font_fallbacks": [],
+  "font_family": "VictorMono Nerd Font Mono",
   "font_size": 15.0,
+  "generated_titles": true,
+  "interface": {
+    "balance_padding": true,
+    "center_tabs": true,
+    "compact_margin": 2.0,
+    "fade_inactive_pane_headers": true,
+    "fade_pane_headers_in_inactive_window": true,
+    "floating_scope": "global",
+    "ground_from_terminal": true,
+    "hide_window_buttons": true,
+    "highlight_active_pane": true,
+    "pane_padding_vertical": 4.0,
+    "pane_roundness": 0.5,
+    "roundness": 2.0,
+    "tab_icon_color": "active_pane",
+    "tab_icon_count": 5,
+    "tabs_fill_available_space": false,
+    "toolbar": "always",
+    "toolbar_bottom_margin": 6.0,
+    "toolbar_height": 44.0,
+    "toolbar_top_margin": 6.0
+  },
+  "light_chrome_theme": "custom:breadog-rounded",
+  "notice_position": "top_right",
+  "notifications": {
+    "blocked": true,
+    "done": true,
+    "error": true,
+    "program_messages": true,
+    "show_in_tabs": true,
+    "system_notifications": true,
+    "working": false
+  },
+  "pane_density": "comfortable",
+  "pane_header": "on_hover",
+  "pane_padding": 4.0,
+  "recorded_shortcuts": [
+    {
+      "action": "client.tab.next",
+      "keys": [
+        "ctrl+pagedown"
+      ],
+      "remove": true
+    },
+    {
+      "action": "client.tab.previous",
+      "keys": [
+        "ctrl+pageup"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.split",
+      "args": {
+        "direction": "right"
+      },
+      "keys": [
+        "ctrl+shift+d"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.split",
+      "args": {
+        "direction": "down"
+      },
+      "keys": [
+        "ctrl+alt+d"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "left"
+      },
+      "keys": [
+        "ctrl+alt+left"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "left"
+      },
+      "keys": [
+        "alt+h"
+      ]
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "right"
+      },
+      "keys": [
+        "ctrl+alt+right"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "right"
+      },
+      "keys": [
+        "alt+l"
+      ]
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "up"
+      },
+      "keys": [
+        "ctrl+alt+up"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "up"
+      },
+      "keys": [
+        "alt+k"
+      ]
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "down"
+      },
+      "keys": [
+        "ctrl+alt+down"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.focus",
+      "args": {
+        "direction": "down"
+      },
+      "keys": [
+        "alt+j"
+      ]
+    },
+    {
+      "action": "pane.floating.open",
+      "keys": [
+        "ctrl+a",
+        "f"
+      ]
+    },
+    {
+      "action": "pane.resize",
+      "args": {
+        "direction": "left"
+      },
+      "keys": [
+        "ctrl+a",
+        "h"
+      ]
+    },
+    {
+      "action": "pane.resize",
+      "args": {
+        "direction": "right"
+      },
+      "keys": [
+        "ctrl+a",
+        "l"
+      ]
+    },
+    {
+      "action": "pane.split",
+      "args": {
+        "direction": "right"
+      },
+      "keys": [
+        "ctrl+a",
+        "v"
+      ]
+    },
+    {
+      "action": "client.sidebar.toggle",
+      "keys": [
+        "ctrl+shift+b"
+      ],
+      "remove": true
+    },
+    {
+      "action": "client.sidebar.toggle",
+      "keys": [
+        "ctrl+shift+s"
+      ]
+    },
+    {
+      "action": "client.tab.new",
+      "keys": [
+        "ctrl+shift+t"
+      ],
+      "remove": true
+    },
+    {
+      "action": "pane.resize",
+      "args": {
+        "direction": "up"
+      },
+      "keys": [
+        "ctrl+a",
+        "k"
+      ]
+    },
+    {
+      "action": "pane.resize",
+      "args": {
+        "direction": "down"
+      },
+      "keys": [
+        "ctrl+a",
+        "j"
+      ]
+    },
+    {
+      "action": "client.toolbar.toggle",
+      "keys": [
+        "ctrl+alt+shift+t"
+      ],
+      "remove": true
+    },
+    {
+      "action": "session.next",
+      "keys": [
+        "ctrl+alt+shift+j"
+      ]
+    },
+    {
+      "action": "session.previous",
+      "keys": [
+        "ctrl+alt+shift+k"
+      ]
+    },
+    {
+      "action": "client.tab.rename",
+      "keys": [
+        "alt+shift+r"
+      ]
+    },
+    {
+      "action": "session.rename",
+      "keys": [
+        "ctrl+alt+shift+r"
+      ]
+    },
+    {
+      "action": "client.theme.toggle_appearance",
+      "keys": [
+        "ctrl+shift+y"
+      ]
+    },
+    {
+      "action": "client.tab.next",
+      "keys": [
+        "alt+shift+l"
+      ]
+    },
+    {
+      "action": "client.tab.previous",
+      "keys": [
+        "alt+shift+h"
+      ]
+    },
+    {
+      "action": "client.tab.next_global",
+      "keys": [
+        "ctrl+tab"
+      ],
+      "remove": true
+    },
+    {
+      "action": "client.tab.next_global",
+      "keys": [
+        "alt+shift+j"
+      ]
+    },
+    {
+      "action": "client.tab.previous_global",
+      "keys": [
+        "ctrl+shift+tab"
+      ],
+      "remove": true
+    },
+    {
+      "action": "client.tab.previous_global",
+      "keys": [
+        "alt+shift+k"
+      ]
+    },
+    {
+      "action": "session.switch",
+      "keys": [
+        "ctrl+k"
+      ],
+      "remove": true
+    },
+    {
+      "action": "session.switch",
+      "keys": [
+        "ctrl+a",
+        "s"
+      ]
+    },
+    {
+      "action": "client.tab.new",
+      "keys": [
+        "ctrl+a",
+        "c"
+      ]
+    },
+    {
+      "action": "client.close",
+      "keys": [
+        "ctrl+shift+w"
+      ],
+      "remove": true
+    },
+    {
+      "action": "client.close",
+      "keys": [
+        "ctrl+a",
+        "x"
+      ]
+    },
+    {
+      "action": "session.new",
+      "keys": [
+        "ctrl+shift+n"
+      ],
+      "remove": true
+    },
+    {
+      "action": "session.new",
+      "keys": [
+        "ctrl+a",
+        "n"
+      ]
+    },
+    {
+      "action": "pane.split",
+      "args": {
+        "direction": "down"
+      },
+      "keys": [
+        "ctrl+a",
+        "shift+2"
+      ]
+    },
+    {
+      "action": "client.toolbar.show",
+      "keys": [
+        "ctrl+shift+t"
+      ]
+    },
+    {
+      "action": "client.toolbar.toggle",
+      "keys": [
+        "ctrl+shift+#"
+      ]
+    },
+    {
+      "action": "pane.floating.restore",
+      "keys": [
+        "ctrl+a",
+        "r"
+      ]
+    },
+    {
+      "action": "pane.floating.close",
+      "keys": [
+        "ctrl+a",
+        "shift+x"
+      ]
+    },
+    {
+      "action": "pane.floating.minimize",
+      "keys": [
+        "ctrl+a",
+        "m"
+      ]
+    }
+  ],
   "terminal": {
+    "copy_on_selection": false,
+    "cursor_force": false,
+    "cursor_style": "block",
     "font": {
-      "style": "regular",
+      "bold_italic": "both",
       "line_height": 0,
       "spacing": 0,
       "spacing_unit": "px",
-      "bold_italic": "both"
+      "style": "regular"
     },
-    "cursor_style": "block",
-    "cursor_force": false,
+    "keep_program_background": true,
     "key_sequence_hints": true,
     "local_echo": "adaptive",
-    "copy_on_selection": false,
     "primary_selection": true,
-    "selection_foreground": "theme",
     "selection_background": "theme",
-    "selection_rounded": true,
-    "keep_program_background": true
+    "selection_foreground": "theme",
+    "selection_rounded": true
   },
-  "font_family": "VictorMono Nerd Font Mono",
-  "font_fallbacks": [],
+  "terminal_theme": "follow_chrome",
+  "terminal_theme_chosen": true,
   "ui_scale": 1.0,
-  "notice_position": "top_right",
-  "notifications": {
-    "show_in_tabs": true,
-    "system_notifications": true,
-    "working": false,
-    "blocked": true,
-    "error": true,
-    "done": true,
-    "program_messages": true
-  },
   "updates": {
     "check": true,
     "install_automatically": false
   },
-  "downloads": {},
-  "agent_session_naming": false,
-  "chrome_theme": "custom:mariana",
-  "dark_chrome_theme": "midnight-tundra",
-  "light_chrome_theme": "ghostty:3024 Day",
-  "appearance_slots_seeded": true,
-  "terminal_theme": "follow_chrome",
-  "terminal_theme_chosen": true,
-  "terminal_theme_declared": true,
-  "generated_titles": true,
-  "recorded_shortcuts": [
-    {
-      "keys": [
-        "ctrl+pagedown"
-      ],
-      "action": "client.tab.next",
-      "remove": true
-    },
-    {
-      "keys": [
-        "ctrl+pageup"
-      ],
-      "action": "client.tab.previous",
-      "remove": true
-    },
-    {
-      "keys": [
-        "ctrl+shift+d"
-      ],
-      "action": "pane.split",
-      "args": {
-        "direction": "right"
-      },
-      "remove": true
-    },
-    {
-      "keys": [
-        "ctrl+alt+d"
-      ],
-      "action": "pane.split",
-      "args": {
-        "direction": "down"
-      },
-      "remove": true
-    },
-    {
-      "keys": [
-        "ctrl+alt+left"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "left"
-      },
-      "remove": true
-    },
-    {
-      "keys": [
-        "alt+h"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "left"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+alt+right"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "right"
-      },
-      "remove": true
-    },
-    {
-      "keys": [
-        "alt+l"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "right"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+alt+up"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "up"
-      },
-      "remove": true
-    },
-    {
-      "keys": [
-        "alt+k"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "up"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+alt+down"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "down"
-      },
-      "remove": true
-    },
-    {
-      "keys": [
-        "alt+j"
-      ],
-      "action": "pane.focus",
-      "args": {
-        "direction": "down"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "f"
-      ],
-      "action": "pane.new_floating"
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "h"
-      ],
-      "action": "pane.resize",
-      "args": {
-        "direction": "left"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "l"
-      ],
-      "action": "pane.resize",
-      "args": {
-        "direction": "right"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "v"
-      ],
-      "action": "pane.split",
-      "args": {
-        "direction": "right"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "s"
-      ],
-      "action": "pane.split",
-      "args": {
-        "direction": "down"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+shift+b"
-      ],
-      "action": "client.sidebar.toggle",
-      "remove": true
-    },
-    {
-      "keys": [
-        "ctrl+shift+s"
-      ],
-      "action": "client.sidebar.toggle"
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "x"
-      ],
-      "action": "pane.close"
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "m"
-      ],
-      "action": "pane.minimize_layer"
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "r"
-      ],
-      "action": "pane.restore_layer"
-    },
-    {
-      "keys": [
-        "ctrl+shift+t"
-      ],
-      "action": "client.tab.new",
-      "remove": true
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "n"
-      ],
-      "action": "client.tab.new"
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "k"
-      ],
-      "action": "pane.resize",
-      "args": {
-        "direction": "up"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+a",
-        "j"
-      ],
-      "action": "pane.resize",
-      "args": {
-        "direction": "down"
-      }
-    },
-    {
-      "keys": [
-        "ctrl+alt+shift+t"
-      ],
-      "action": "client.toolbar.toggle",
-      "remove": true
-    },
-    {
-      "keys": [
-        "ctrl+shift+t"
-      ],
-      "action": "client.toolbar.toggle"
-    },
-    {
-      "keys": [
-        "alt+shift+j"
-      ],
-      "action": "client.tab.next"
-    },
-    {
-      "keys": [
-        "alt+shift+k"
-      ],
-      "action": "client.tab.previous"
-    },
-    {
-      "keys": [
-        "ctrl+alt+shift+j"
-      ],
-      "action": "session.next"
-    },
-    {
-      "keys": [
-        "ctrl+alt+shift+k"
-      ],
-      "action": "session.previous"
-    },
-    {
-      "keys": [
-        "alt+shift+r"
-      ],
-      "action": "client.tab.rename"
-    },
-    {
-      "keys": [
-        "ctrl+alt+shift+r"
-      ],
-      "action": "session.rename"
-    }
-  ]
+  "vertical_tabs": false
 }
