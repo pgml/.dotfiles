@@ -12,6 +12,7 @@
   "interface": {
     "animate_floating": true,
     "balance_padding": true,
+    "blur_behind": true,
     "center_tabs": true,
     "compact_margin": 2.0,
     "dim_behind_floating": true,
@@ -38,7 +39,8 @@
     "toolbar_bottom_margin": 6.0,
     "toolbar_clock": true,
     "toolbar_height": 46.0,
-    "toolbar_top_margin": 6.0
+    "toolbar_top_margin": 6.0,
+    "window_opacity": 0.90000015
   },
   "light_chrome_theme": "custom:breadog-rounded",
   "notice_position": "top_right",
