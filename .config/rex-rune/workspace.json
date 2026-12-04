@@ -3,29 +3,41 @@
   "appearance_slots_seeded": true,
   "chrome_theme": "custom:mariana-rounded",
   "dark_chrome_theme": "custom:mariana-rounded",
-  "font_fallbacks": [],
+  "font_fallbacks": [
+    "Symbols Nerd Font"
+  ],
   "font_family": "VictorMono Nerd Font Mono",
   "font_size": 15.0,
   "generated_titles": true,
   "interface": {
+    "animate_floating": true,
     "balance_padding": true,
     "center_tabs": true,
     "compact_margin": 2.0,
+    "dim_behind_floating": true,
     "fade_inactive_pane_headers": true,
     "fade_pane_headers_in_inactive_window": true,
     "floating_scope": "global",
+    "floating_speed": 2.5,
     "ground_from_terminal": true,
+    "hide_commands_button": true,
+    "hide_new_tab_button": true,
     "hide_window_buttons": true,
     "highlight_active_pane": true,
+    "lifted_shadow": 2.0,
+    "lone_pane_card": true,
     "pane_padding_vertical": 4.0,
-    "pane_roundness": 0.5,
+    "pane_roundness": 0.25,
+    "pane_shadow": 0.5,
+    "pane_shadow_size": 0.5,
     "roundness": 2.0,
     "tab_icon_color": "active_pane",
     "tab_icon_count": 5,
     "tabs_fill_available_space": false,
     "toolbar": "always",
     "toolbar_bottom_margin": 6.0,
-    "toolbar_height": 44.0,
+    "toolbar_clock": true,
+    "toolbar_height": 46.0,
     "toolbar_top_margin": 6.0
   },
   "light_chrome_theme": "custom:breadog-rounded",
@@ -396,8 +408,45 @@
         "ctrl+a",
         "m"
       ]
+    },
+    {
+      "action": "pane.move",
+      "args": {
+        "direction": "left"
+      },
+      "keys": [
+        "ctrl+alt+h"
+      ]
+    },
+    {
+      "action": "pane.move",
+      "args": {
+        "direction": "right"
+      },
+      "keys": [
+        "ctrl+alt+l"
+      ]
+    },
+    {
+      "action": "pane.move",
+      "args": {
+        "direction": "up"
+      },
+      "keys": [
+        "ctrl+alt+k"
+      ]
+    },
+    {
+      "action": "pane.move",
+      "args": {
+        "direction": "down"
+      },
+      "keys": [
+        "ctrl+alt+j"
+      ]
     }
   ],
+  "sidebar_open": false,
   "terminal": {
     "copy_on_selection": false,
     "cursor_force": false,
@@ -419,10 +468,15 @@
   },
   "terminal_theme": "follow_chrome",
   "terminal_theme_chosen": true,
+  "terminal_theme_declared": true,
   "ui_scale": 1.0,
   "updates": {
     "check": true,
     "install_automatically": false
   },
-  "vertical_tabs": false
+  "vertical_tabs": false,
+  "window_size": [
+    2486.0,
+    1418.0
+  ]
 }

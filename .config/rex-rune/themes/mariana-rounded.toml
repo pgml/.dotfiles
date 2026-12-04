@@ -1,7 +1,7 @@
 name = "Mariana Rounded"
 appearance = "dark"
 
-ground = "#36414d"
+ground = "#1e2832"
 sidebar = "#29323b"
 card = "#2e3842"
 popover = "#343d46"

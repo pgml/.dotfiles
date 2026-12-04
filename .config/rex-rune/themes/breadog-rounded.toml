@@ -1,0 +1,39 @@
+name = "Breadog Rounded"
+appearance = "light"
+
+ground = "#c3c3c4"
+sidebar = "#d1d1d2"
+card = "#dadadb"
+popover = "#e3e3e3"
+surface_raised = "#d1d1d2"
+ink = "#362c24"
+muted = "#6e6258"
+accent = "#005cb4"
+accent2 = "#8b4c00"
+live = "#007232"
+warning = "#ae6000"
+danger = "#b10b00"
+on_accent = "#ffffff"
+terminal_selection = "#a8a8a9"
+border_subtle = "#b8b8b9"
+border_strong = "#eeeeee"
+sidebar_border = "#dddddd"
+sidebar_border_top = "#dedede"
+active_tab = "#eeeeee"
+pane_border = "#dedede"
+pane_border_top = "#eeeeee"
+pane_focus = "#00809a"
+
+[terminal]
+background = "#d9d9da"
+foreground = "#362c24"
+cursor = "#362c24"
+cursor_text = "#f1ebe6"
+selection_background = "#362c24"
+selection_foreground = "#f1ebe6"
+ansi = [
+  "#362c24", "#b10b00", "#007232", "#8b4c00",
+  "#005cb4", "#9b0097", "#006a78", "#baa99d",
+  "#514337", "#de1100", "#008f40", "#ae6000",
+  "#0074e1", "#c300bd", "#008697", "#eae1da"
+]
