@@ -10,6 +10,7 @@ end
 
 require "pgml.keymap"
 require "pgml.utils"
+require "pgml.session"
 
 vim.cmd("colorscheme nana")
 

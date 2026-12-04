@@ -25,10 +25,9 @@
     "hide_new_tab_button": true,
     "hide_window_buttons": true,
     "highlight_active_pane": true,
-    "lifted_shadow": 2.0,
     "lone_pane_card": true,
     "pane_padding_vertical": 4.0,
-    "pane_roundness": 0.25,
+    "pane_roundness": 0.5,
     "pane_shadow": 0.5,
     "pane_shadow_size": 0.5,
     "roundness": 2.0,
@@ -40,7 +39,7 @@
     "toolbar_clock": true,
     "toolbar_height": 46.0,
     "toolbar_top_margin": 6.0,
-    "window_opacity": 0.90000015
+    "window_opacity": 0.95
   },
   "light_chrome_theme": "custom:breadog-rounded",
   "notice_position": "top_right",
@@ -478,7 +477,7 @@
   },
   "vertical_tabs": false,
   "window_size": [
-    2486.0,
-    1418.0
+    1846.0,
+    1058.0
   ]
 }
