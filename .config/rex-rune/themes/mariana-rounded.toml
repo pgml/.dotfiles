@@ -18,6 +18,7 @@ terminal_selection = "#4e5a65"
 border_subtle = "#3b4651"
 border_strong = "#4e5a65"
 sidebar_border = "#3b4651"
+pane_focus = "#cccccc"
 
 [terminal]
 background = "#2e3842"

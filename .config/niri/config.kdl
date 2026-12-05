@@ -103,6 +103,8 @@ layout {
 
 	empty-workspace-above-first
 
+	fullscreen-backdrop-color "transparent"
+
 	tab-indicator {
 		length total-proportion=0.5
 		corner-radius 10
@@ -134,11 +136,11 @@ layout {
 
 	shadow {
 		on
-		draw-behind-window true
-		offset x=0 y=0
-		softness 25
+		draw-behind-window false
+		offset x=0 y=2
+		softness 10
 		spread 0
-		color "#0005"
+		color "#000000aa"
 	}
 
 	struts {
@@ -157,8 +159,8 @@ window-rule {
 	background-effect {
 		blur true
 		noise 0.05
-		saturation 8
-		xray false
+		//saturation 0
+		xray true
 	}
 
 	popups {
@@ -275,8 +277,8 @@ binds {
 		spawn-sh "ghostty +new-window";
 	}
 
-	Mod+Shift+T {
-		spawn "rex-rune";
+	Mod+Alt+R {
+		spawn "~/.local/bin/rex-rune";
 	}
 
 	Mod+Ctrl+T {

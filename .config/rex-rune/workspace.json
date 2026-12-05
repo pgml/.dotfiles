@@ -11,35 +11,48 @@
   "generated_titles": true,
   "interface": {
     "animate_floating": true,
+    "animation_speed": 2.5,
     "balance_padding": true,
-    "blur_behind": true,
     "center_tabs": true,
     "compact_margin": 2.0,
+    "deck_inset": 4.0,
+    "deck_step": 6.0,
     "dim_behind_floating": true,
     "fade_inactive_pane_headers": true,
-    "fade_pane_headers_in_inactive_window": true,
+    "fade_pane_headers_in_inactive_window": false,
     "floating_scope": "global",
-    "floating_speed": 2.5,
-    "ground_from_terminal": true,
+    "focus_border": 2.0,
+    "header_buttons": "on_hover",
     "hide_commands_button": true,
     "hide_new_tab_button": true,
+    "hide_sidebar_button": true,
     "hide_window_buttons": true,
+    "hide_zoom_count": true,
     "highlight_active_pane": true,
+    "keep_tab_icon_order": true,
+    "keep_zoom_on_focus": true,
     "lone_pane_card": true,
+    "pane_gap": 10.0,
+    "pane_opacity": 1.0,
     "pane_padding_vertical": 4.0,
     "pane_roundness": 0.5,
-    "pane_shadow": 0.5,
-    "pane_shadow_size": 0.5,
+    "pane_shadow": 0.0,
+    "popup_roundness": 0.5,
     "roundness": 2.0,
+    "sidebar_opacity": 0.0,
+    "tab_dividers": true,
     "tab_icon_color": "active_pane",
     "tab_icon_count": 5,
+    "tab_numbers": true,
     "tabs_fill_available_space": false,
-    "toolbar": "always",
-    "toolbar_bottom_margin": 6.0,
+    "toolbar": "hidden",
+    "toolbar_bottom_margin": 8.0,
     "toolbar_clock": true,
     "toolbar_height": 46.0,
-    "toolbar_top_margin": 6.0,
-    "window_opacity": 0.95
+    "toolbar_top_margin": 8.0,
+    "window_opacity": 0.9,
+    "zoom_peek": true,
+    "zoom_peek_side": "top"
   },
   "light_chrome_theme": "custom:breadog-rounded",
   "notice_position": "top_right",
@@ -53,7 +66,7 @@
     "working": false
   },
   "pane_density": "comfortable",
-  "pane_header": "on_hover",
+  "pane_header": "always",
   "pane_padding": 4.0,
   "recorded_shortcuts": [
     {
@@ -191,16 +204,6 @@
       "keys": [
         "ctrl+a",
         "l"
-      ]
-    },
-    {
-      "action": "pane.split",
-      "args": {
-        "direction": "right"
-      },
-      "keys": [
-        "ctrl+a",
-        "v"
       ]
     },
     {
@@ -361,13 +364,6 @@
       "remove": true
     },
     {
-      "action": "session.new",
-      "keys": [
-        "ctrl+a",
-        "n"
-      ]
-    },
-    {
       "action": "pane.split",
       "args": {
         "direction": "down"
@@ -445,6 +441,43 @@
       "keys": [
         "ctrl+alt+j"
       ]
+    },
+    {
+      "action": "client.tab.close",
+      "keys": [
+        "ctrl+shift+w"
+      ]
+    },
+    {
+      "action": "pane.split",
+      "args": {
+        "direction": "right"
+      },
+      "keys": [
+        "ctrl+a",
+        "shift+5"
+      ]
+    },
+    {
+      "action": "pane.balance",
+      "keys": [
+        "ctrl+a",
+        "shift+0"
+      ]
+    },
+    {
+      "action": "session.close",
+      "keys": [
+        "ctrl+a",
+        "y"
+      ]
+    },
+    {
+      "action": "session.new",
+      "keys": [
+        "ctrl+a",
+        "n"
+      ]
     }
   ],
   "sidebar_open": false,
@@ -454,6 +487,7 @@
     "cursor_style": "block",
     "font": {
       "bold_italic": "both",
+      "ligatures": true,
       "line_height": 0,
       "spacing": 0,
       "spacing_unit": "px",
