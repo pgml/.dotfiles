@@ -66,6 +66,10 @@ workspace "gaming" {
 	open-on-output "DP-3"
 }
 
+workspace "Video" {
+	open-on-output "HDMI-A-1"
+}
+
 workspace "comms" {
 	open-on-output "HDMI-A-1"
 }

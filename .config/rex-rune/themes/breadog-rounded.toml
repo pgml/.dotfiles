@@ -21,7 +21,7 @@ sidebar_border = "#dddddd"
 sidebar_border_top = "#dedede"
 active_tab = "#eeeeee"
 pane_border = "#dedede"
-pane_border_top = "#eeeeee"
+pane_border_top = "#eaeaea"
 pane_focus = "#00809a"
 
 [terminal]
