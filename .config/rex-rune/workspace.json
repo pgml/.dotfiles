@@ -11,32 +11,30 @@
   "generated_titles": true,
   "interface": {
     "animate_floating": true,
-    "animation_speed": 2.5,
     "balance_padding": true,
     "center_tabs": true,
     "compact_margin": 2.0,
-    "deck_inset": 4.0,
+    "deck_inset": 8.0,
     "deck_step": 6.0,
     "dim_behind_floating": true,
     "fade_inactive_pane_headers": true,
     "fade_pane_headers_in_inactive_window": false,
     "floating_scope": "global",
+    "floating_speed": 2.5,
     "focus_border": 2.0,
     "header_buttons": "on_hover",
     "hide_commands_button": true,
     "hide_new_tab_button": true,
     "hide_sidebar_button": true,
     "hide_window_buttons": true,
-    "hide_zoom_count": true,
     "highlight_active_pane": true,
     "keep_tab_icon_order": true,
     "keep_zoom_on_focus": true,
     "lone_pane_card": true,
-    "pane_gap": 10.0,
     "pane_opacity": 1.0,
     "pane_padding_vertical": 4.0,
     "pane_roundness": 0.5,
-    "pane_shadow": 0.5,
+    "pane_shadow": 0.25,
     "pane_shadow_size": 0.5,
     "popup_roundness": 0.5,
     "roundness": 2.0,
@@ -45,11 +43,13 @@
     "tab_icon_color": "active_pane",
     "tab_icon_count": 5,
     "tabs_fill_available_space": false,
-    "toolbar": "hidden",
+    "toolbar": "always",
     "toolbar_bottom_margin": 8.0,
     "toolbar_clock": true,
     "toolbar_height": 44.0,
     "toolbar_top_margin": 8.0,
+    "zen_width": 110.0,
+    "zoom_badge": true,
     "zoom_peek": true,
     "zoom_peek_side": "top"
   },
@@ -65,7 +65,7 @@
     "working": false
   },
   "pane_density": "comfortable",
-  "pane_header": "on_hover",
+  "pane_header": "always",
   "pane_padding": 4.0,
   "recorded_shortcuts": [
     {
@@ -521,11 +521,26 @@
     {
       "action": "pane.zoom_column",
       "keys": [
-        "ctrl+w"
+        "ctrl+a",
+        "w"
+      ]
+    },
+    {
+      "action": "client.pane_headers.toggle",
+      "keys": [
+        "ctrl+h"
+      ]
+    },
+    {
+      "action": "client.zen.toggle",
+      "keys": [
+        "ctrl+a",
+        "z"
       ]
     }
   ],
   "sidebar_open": false,
+  "sidebar_width": 237.0,
   "terminal": {
     "copy_on_selection": false,
     "cursor_force": false,
@@ -536,7 +551,8 @@
       "line_height": 0,
       "spacing": 0,
       "spacing_unit": "px",
-      "style": "regular"
+      "style": "regular",
+      "weight": 500
     },
     "keep_program_background": true,
     "key_sequence_hints": true,
@@ -556,7 +572,7 @@
   },
   "vertical_tabs": false,
   "window_size": [
-    1846.0,
-    1058.0
+    1236.0,
+    1418.0
   ]
 }

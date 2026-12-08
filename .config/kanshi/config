@@ -23,6 +23,11 @@ profile {
 }
 
 profile {
+	output DVI-I-2 enable position 0,0
+	output eDP-1 enable position 2560,800
+}
+
+profile {
 	output eDP-1 disable
 	output DP-3 enable position 0,0
 }

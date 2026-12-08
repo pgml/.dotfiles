@@ -9,7 +9,7 @@ precmd_functions+=(_reset_history_browsing)
 # Queries the history preview binary and renders the static match preview below the prompt.
 function _update_history_preview() {
     if [[ -z "$BUFFER" ]]; then
-        zle -M ""
+        unset POSTDISPLAY
         return
     fi
 
@@ -17,9 +17,9 @@ function _update_history_preview() {
 	preview=$(~/.dotfiles/.local/bin/history-preview --preview "$BUFFER" "$COLUMNS" 2>/dev/null)
 
     if [[ -n "$preview" ]]; then
-        zle -M "$preview"
+        POSTDISPLAY=$'\n'"$preview"
     else
-        zle -M ""
+        unset POSTDISPLAY
     fi
 }
 
@@ -42,7 +42,7 @@ function _select_history_with_bubbletea() {
     if [[ -z "$BUFFER" ]]; then
         return
     fi
-    zle -M ""
+    unset POSTDISPLAY
 
     # Clear any active ghost text from zsh-autosuggestions
     if (($+functions[_zsh_autosuggest_clear])); then
@@ -98,7 +98,7 @@ function _select_history_with_bubbletea() {
 # Accepts and executes the current buffer while clearing preview text and resetting state.
 function _custom_accept_line() {
     _HISTORY_BROWSING=0
-    zle -M ""
+    unset POSTDISPLAY
     zle .accept-line
 }
 
@@ -106,11 +106,11 @@ function _custom_accept_line() {
 function _arrow_up_handler() {
     if [[ "$_HISTORY_BROWSING" -eq 1 ]]; then
         zle .up-line-or-history
-        zle -M ""
+        unset POSTDISPLAY
     elif [[ -z "$BUFFER" ]]; then
         _HISTORY_BROWSING=1
         zle .up-line-or-history
-        zle -M ""
+        unset POSTDISPLAY
     else
         _select_history_with_bubbletea
     fi
@@ -120,12 +120,12 @@ function _arrow_up_handler() {
 function _arrow_down_handler() {
     if [[ "$_HISTORY_BROWSING" -eq 1 ]]; then
         zle .down-line-or-history
-        zle -M ""
+        unset POSTDISPLAY
         if [[ -z "$BUFFER" ]]; then
             _HISTORY_BROWSING=0
         fi
     elif [[ -z "$BUFFER" ]]; then
-        zle -M ""
+        unset POSTDISPLAY
     else
         _select_history_with_bubbletea
     fi

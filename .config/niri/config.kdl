@@ -315,6 +315,10 @@ binds {
 				--new-window";
 	}
 
+	Mod+Ctrl+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" {
+		spawn "swaylock"
+	}
+
 	// --- Volume internal - tuxedo
 	//XF86AudioRaiseVolume allow-when-locked=true {
 	//	spawn "wpctl" "set-volume" "@DEFAULT_SINK@" "5%+"
