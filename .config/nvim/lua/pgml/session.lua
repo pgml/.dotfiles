@@ -14,8 +14,9 @@ local function session_root()
 		return vim.fn.getcwd()
 	end
 
-	if argc == 1 and vim.fn.isdirectory(vim.fn.argv(0)) == 1 then
-		return vim.fn.fnamemodify(vim.fn.argv(0), ":p")
+	local arg = vim.fn.argv(0):gsub("^oil://", "") ---@type string
+	if argc == 1 and vim.fn.isdirectory(arg) == 1 then
+		return vim.fn.fnamemodify(arg, ":p")
 	end
 
 	return nil
@@ -24,6 +25,16 @@ end
 local function path_for(root)
 	local name = root:gsub("/+$", ""):gsub("/", "%%")
 	return session_dir .. "/" .. name .. ".vim"
+end
+
+-- oil takes over a directory argument (already renamed to oil:// here) and fills it
+-- asynchronously, racing the session restore. When that directory has a session,
+-- start in it with no arguments and an unnamed buffer instead, like plain `nvim`.
+local dir_arg = vim.fn.argc() == 1 and vim.fn.argv(0):gsub("^oil://", "") or "" ---@type string
+if vim.fn.isdirectory(dir_arg) == 1 and vim.fn.filereadable(path_for(vim.fn.fnamemodify(dir_arg, ":p"))) == 1 then
+	vim.cmd.cd(vim.fn.fnameescape(dir_arg))
+	vim.cmd("%argdelete")
+	vim.cmd("silent 0file")
 end
 
 local function save()
@@ -40,9 +51,10 @@ end
 local function remove_stale_buffers()
 	for _, buf in ipairs(vim.api.nvim_list_bufs()) do
 		local name = vim.api.nvim_buf_get_name(buf)
-		local stale = name ~= ""
-			and vim.bo[buf].buftype == ""
-			and (vim.fn.isdirectory(name) == 1 or vim.fn.filereadable(name) == 0)
+		local stale = name:match("^oil://") ~= nil
+			or (name ~= ""
+				and vim.bo[buf].buftype == ""
+				and (vim.fn.isdirectory(name) == 1 or vim.fn.filereadable(name) == 0))
 
 		if stale and not vim.bo[buf].modified then
 			pcall(vim.api.nvim_buf_delete, buf, { force = true })

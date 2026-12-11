@@ -100,7 +100,7 @@ window-rule {
 
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Layout
 layout {
-	gaps 12
+	gaps 10
 
 	center-focused-column "never"
 	always-center-single-column
@@ -116,6 +116,7 @@ layout {
 		inactive-color "gray"
 		urgent-color "blue"
 		gap -1
+		width 2
 		gaps-between-tabs 0
 	}
 
@@ -126,7 +127,7 @@ layout {
 	}
 
 	focus-ring {
-		width 2
+		width 1
 		inactive-color "rgba(0, 0, 0, 0)"
 		active-gradient from="#00d4ff" to="#fff239" angle=45
 	}
@@ -260,7 +261,6 @@ window-rule {
 	match app-id=r#"^org\.gnome\.World\.Secrets$"#
 	block-out-from "screen-capture"
 }
-
 
 binds {
 	Mod+Shift+Slash { show-hotkey-overlay; }

@@ -23,6 +23,7 @@ active_tab = "#e0e0e0"
 pane_border = "#dedede"
 pane_border_top = "#eaeaea"
 pane_focus = "#00809a"
+stack_bar = "#d32f2f"
 
 [terminal]
 background = "#d9d9da"
