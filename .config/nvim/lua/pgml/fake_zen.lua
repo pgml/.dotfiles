@@ -518,20 +518,6 @@ function M.setup(opts)
 	M.config = vim.tbl_deep_extend("force", vim.deepcopy(defaults), opts or {})
 	state.separators_hidden = M.config.hide_separators_on_start
 
-	for _, name in ipairs({
-		"ZenToggle",
-		"ZenRepair",
-		"ZenReset",
-		"ZenDebug",
-		"ZenHideSeparators",
-		"ZenShowSeparators",
-		"ZenToggleSeparators",
-		"ZenFake",
-		"PadReset",
-	}) do
-		pcall(vim.api.nvim_del_user_command, name)
-	end
-
 	set_command("FakeZenToggle", M.toggle, "Toggle centered FakeZen layout")
 	set_command("FakeZenRepair", function()
 		M.repair()

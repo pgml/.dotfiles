@@ -34,15 +34,16 @@
     "fade_inactive_pane_headers": true,
     "fade_pane_headers_in_inactive_window": false,
     "floating_scope": "global",
-    "focus_border": 2.0,
     "header_buttons": "on_hover",
     "hide_commands_button": true,
     "hide_new_tab_button": true,
+    "hide_settings_button": true,
     "hide_sidebar_button": true,
     "hide_tab_bar_background": true,
     "hide_toolbar_borders": true,
     "hide_window_buttons": true,
     "hide_workspace_button": true,
+    "hide_zoom_count": true,
     "highlight_active_pane": true,
     "keep_tab_icon_order": true,
     "keep_zoom_on_focus": true,
@@ -55,8 +56,10 @@
     "pane_shadow": 0.25,
     "pane_shadow_size": 0.5,
     "popup_roundness": 0.25,
-    "roundness": 0.75,
+    "roundness": 0.5,
     "sidebar_opacity": 0.0,
+    "stack_bar_background": true,
+    "stack_bar_width": 1.0,
     "tab_dividers": true,
     "tab_icon_color": "active_pane",
     "tab_icon_count": 5,
@@ -70,9 +73,10 @@
     "toolbar_top_margin": 2.0,
     "zen_width": 120.0,
     "zoom_badge": true,
+    "zoom_focus_axis": "vertical",
     "zoom_focus_by_column": true,
     "zoom_peek": true,
-    "zoom_peek_side": "top"
+    "zoom_peek_side": "left"
   },
   "light_chrome_theme": "custom:breadog-rounded",
   "notice_position": "top_right",
@@ -547,16 +551,16 @@
       ]
     },
     {
-      "action": "client.pane_headers.toggle",
-      "keys": [
-        "ctrl+h"
-      ]
-    },
-    {
       "action": "client.zen.toggle",
       "keys": [
         "ctrl+a",
         "z"
+      ]
+    },
+    {
+      "action": "client.pane_headers.toggle",
+      "keys": [
+        "ctrl+."
       ]
     }
   ],

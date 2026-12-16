@@ -19,6 +19,7 @@ vim.lsp.inlay_hint.enable(false)
 vim.api.nvim_set_hl(0, "TabLine", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "TabLineSel", { bg = "NONE", bold = true })
 vim.api.nvim_set_hl(0, "TabLineFill", { bg = "NONE" })
+vim.api.nvim_set_hl(0, "BlinkCmpKind", { link = "Special" })
 
 vim.diagnostic.config({
 	virtual_text = true,
