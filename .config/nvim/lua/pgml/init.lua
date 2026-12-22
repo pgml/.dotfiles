@@ -20,6 +20,22 @@ vim.api.nvim_set_hl(0, "TabLine", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "TabLineSel", { bg = "NONE", bold = true })
 vim.api.nvim_set_hl(0, "TabLineFill", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "BlinkCmpKind", { link = "Special" })
+for group, kinds in pairs({
+	["@function"] = { "Function", "Method", "Constructor" },
+	["@property"] = { "Field", "Property" },
+	["@variable"] = { "Variable" },
+	["@constant"] = { "Constant", "EnumMember" },
+	["@type"] = { "Struct", "Class", "Interface", "Enum", "TypeParameter" },
+	["@module"] = { "Module" },
+	["@keyword"] = { "Keyword" },
+	["Comment"] = { "Snippet", "Text" },
+}) do
+	for _, kind in ipairs(kinds) do
+		vim.api.nvim_set_hl(0, "BlinkCmpKind" .. kind, { link = group })
+	end
+end
+vim.api.nvim_set_hl(0, "BlinkCmpLabelDescription", { link = "Comment" })
+vim.api.nvim_set_hl(0, "BlinkCmpLabelMatch", { bold = true })
 
 vim.diagnostic.config({
 	virtual_text = true,
